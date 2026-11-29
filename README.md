@@ -14,11 +14,11 @@ x install headroom
 
 ## Code insight
 
-Total: **745,559** lines of code across **2524** files in the top 5 languages.
+Total: **745,851** lines of code across **2524** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 541,369 | 41,373 | 103,335 | 1883 |
+| Python | 541,661 | 41,409 | 103,389 | 1883 |
 | Json | 85,114 | 0 | 0 | 292 |
 | Rust | 69,437 | 7,145 | 6,774 | 230 |
 | JavaScript | 22,391 | 721 | 275 | 16 |
@@ -33,27 +33,27 @@ Total: **745,559** lines of code across **2524** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.45.0` (2026-11-22)
-- **Last commit**: 2026-11-26
+- **Last commit**: 2026-11-28
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 81,033 · **Forks**: 6,364 · **Open issues**: 1,411 · **Contributors**: 405
+- **Stars**: 81,095 · **Forks**: 6,372 · **Open issues**: 1,411 · **Contributors**: 405
 
 ## Totals (cumulative)
 
-- **Releases**: 179 · **Merged PRs**: 2652 · **Open PRs**: 204 · **Closed issues**: 1274 · **Open issues**: 137 · **Commits**: 3835
+- **Releases**: 179 · **Merged PRs**: 2653 · **Open PRs**: 208 · **Closed issues**: 1274 · **Open issues**: 137 · **Commits**: 3836
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-09-29 | 7 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-08-30 | 10 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-01 | 31 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-03 | 100 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-08 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-10-30 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-09-30 | 7 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-08-31 | 10 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-02 | 30 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-04 | 100 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-09 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -68,6 +68,15 @@ Total: **745,559** lines of code across **2524** files in the top 5 languages.
 | [headroom_ai-0.45.0-cp310-abi3-win_amd64.whl](https://github.com/chopratejas/headroom/releases/download/v0.45.0/headroom_ai-0.45.0-cp310-abi3-win_amd64.whl) | 15.2 MiB | `other` |
 | [headroom_ai-0.45.0.tar.gz](https://github.com/chopratejas/headroom/releases/download/v0.45.0/headroom_ai-0.45.0.tar.gz) | 3.5 MiB | `native/unknown` |
 
+## Distribution status
+
+Reported by **5** distros on [repology.org](https://repology.org/project/headroom). **1** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `0.44.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.42.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for headroom lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `headroom` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -77,4 +86,4 @@ Install metadata for headroom lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T07:45:26Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:19:10Z._
