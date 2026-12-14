@@ -38,22 +38,22 @@ Total: **782,391** lines of code across **2611** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 82,006 · **Forks**: 6,492 · **Open issues**: 1,457 · **Contributors**: 419
+- **Stars**: 82,062 · **Forks**: 6,495 · **Open issues**: 1,459 · **Contributors**: 419
 
 ## Totals (cumulative)
 
-- **Releases**: 180 · **Merged PRs**: 2763 · **Open PRs**: 218 · **Closed issues**: 1335 · **Open issues**: 122 · **Commits**: 3944
+- **Releases**: 180 · **Merged PRs**: 2762 · **Open PRs**: 225 · **Closed issues**: 1335 · **Open issues**: 124 · **Commits**: 3944
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-14 | 7 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-14 | 11 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-16 | 28 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-18 | 100 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-23 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-14 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-15 | 6 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-15 | 11 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-17 | 27 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-19 | 100 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-24 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for headroom lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:21:23Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:18:53Z._
