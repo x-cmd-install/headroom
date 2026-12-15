@@ -14,15 +14,15 @@ x install headroom
 
 ## 代码洞察
 
-合计: **782,391** 行代码（覆盖前 5 种语言、共 **2611** 个文件）。
+合计: **787,922** 行代码（覆盖前 5 种语言、共 **2617** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 565,318 | 43,011 | 107,813 | 1930 |
-| Json | 88,752 | 0 | 0 | 316 |
+| Python | 570,912 | 43,455 | 108,791 | 1937 |
+| Json | 88,683 | 0 | 0 | 315 |
 | Rust | 77,736 | 7,944 | 7,061 | 244 |
-| JavaScript | 22,488 | 723 | 278 | 16 |
-| TypeScript | 19,488 | 1,983 | 2,911 | 105 |
+| JavaScript | 22,478 | 723 | 278 | 16 |
+| TypeScript | 19,504 | 1,985 | 2,912 | 105 |
 
 ## 源代码
 
@@ -33,27 +33,27 @@ x install headroom
 ## 发布
 
 - **最新版本**: `v0.46.0` (2026-12-09)
-- **最近提交**: 2026-12-13
+- **最近提交**: 2026-12-15
 - **Release 含资产**: 8 个
 
 ## 流行度
 
-- **Star**: 82,062 · **Fork**: 6,495 · **开放 issue**: 1,459 · **贡献者**: 419
+- **Star**: 82,122 · **Fork**: 6,507 · **开放 issue**: 1,462 · **贡献者**: 420
 
 ## 累计统计
 
-- **发布数**: 180 · **已合并 PR**: 2762 · **开放 PR**: 225 · **已关闭 issue**: 1335 · **开放 issue**: 124 · **提交数**: 3944
+- **发布数**: 180 · **已合并 PR**: 2780 · **开放 PR**: 222 · **已关闭 issue**: 1337 · **开放 issue**: 125 · **提交数**: 3958
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-15 | 6 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-15 | 11 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-17 | 27 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-19 | 100 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-24 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-15 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-16 | 6 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-16 | 11 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-18 | 27 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-20 | 100 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-25 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release 资产
 
@@ -68,6 +68,15 @@ x install headroom
 | [headroom_ai-0.46.0-cp310-abi3-win_amd64.whl](https://github.com/chopratejas/headroom/releases/download/v0.46.0/headroom_ai-0.46.0-cp310-abi3-win_amd64.whl) | 15.4 MiB | `other` |
 | [headroom_ai-0.46.0.tar.gz](https://github.com/chopratejas/headroom/releases/download/v0.46.0/headroom_ai-0.46.0.tar.gz) | 3.6 MiB | `native/unknown` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/headroom) 上共有 **6** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**5** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Nix unstable | `0.44.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.42.0` | ⚠️ outdated |
+
 ## 改进这些数据
 
 headroom 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `headroom` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -77,4 +86,4 @@ headroom 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261214.yml` · 2026-12-14T14:18:54Z._
+_数据快照: `data/card/261215.yml` · 2026-12-15T20:21:37Z._
