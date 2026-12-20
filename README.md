@@ -14,14 +14,14 @@ x install headroom
 
 ## Code insight
 
-Total: **793,622** lines of code across **2635** files in the top 5 languages.
+Total: **801,678** lines of code across **2649** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 576,499 | 43,711 | 109,820 | 1955 |
-| Json | 88,796 | 0 | 0 | 315 |
-| Rust | 77,736 | 7,946 | 7,061 | 244 |
-| JavaScript | 22,478 | 723 | 278 | 16 |
+| Python | 582,044 | 44,176 | 110,764 | 1967 |
+| Json | 89,448 | 0 | 0 | 316 |
+| Rust | 79,530 | 8,165 | 7,143 | 245 |
+| JavaScript | 22,543 | 738 | 278 | 16 |
 | TypeScript | 19,504 | 1,985 | 2,912 | 105 |
 
 ## Source
@@ -38,22 +38,22 @@ Total: **793,622** lines of code across **2635** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 82,291 · **Forks**: 6,531 · **Open issues**: 1,473 · **Contributors**: 420
+- **Stars**: 82,342 · **Forks**: 6,540 · **Open issues**: 1,475 · **Contributors**: 420
 
 ## Totals (cumulative)
 
-- **Releases**: 180 · **Merged PRs**: 2796 · **Open PRs**: 252 · **Closed issues**: 1338 · **Open issues**: 135 · **Commits**: 3974
+- **Releases**: 180 · **Merged PRs**: 2807 · **Open PRs**: 251 · **Closed issues**: 1339 · **Open issues**: 136 · **Commits**: 3985
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-20 | 6 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-20 | 11 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-22 | 27 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-24 | 100 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-29 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-20 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-21 | 6 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-21 | 11 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-23 | 26 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-25 | 100 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-30 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for headroom lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:00:16Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T04:51:45Z._
