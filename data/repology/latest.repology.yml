@@ -25,7 +25,7 @@
 - repo: homebrew_casks
   srcname: headroom
   visiblename: Headroom
-  version: 0.9.72
+  version: 0.9.73
   origversion: null
   status: outdated
   summary: Reduce token usage for Claude Code and Codex
@@ -43,7 +43,7 @@
 - repo: nix_unstable
   srcname: headroom
   visiblename: headroom
-  version: 0.44.0
+  version: 0.46.0
   origversion: null
   status: outdated
   summary: Context optimization layer for LLM applications
