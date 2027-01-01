@@ -14,13 +14,13 @@ x install headroom
 
 ## 代码洞察
 
-合计: **857,825** 行代码（覆盖前 5 种语言、共 **2730** 个文件）。
+合计: **869,175** 行代码（覆盖前 5 种语言、共 **2741** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 628,853 | 46,562 | 118,829 | 2042 |
-| Json | 90,053 | 0 | 0 | 317 |
-| Rust | 87,366 | 8,444 | 7,511 | 250 |
+| Python | 639,234 | 47,016 | 120,604 | 2053 |
+| Json | 90,054 | 0 | 0 | 317 |
+| Rust | 88,334 | 8,471 | 7,533 | 250 |
 | JavaScript | 22,627 | 771 | 279 | 16 |
 | TypeScript | 19,499 | 1,986 | 2,915 | 105 |
 
@@ -32,41 +32,41 @@ x install headroom
 
 ## 发布
 
-- **最新版本**: `v0.46.0` (2026-12-09)
-- **最近提交**: 2026-12-31
+- **最新版本**: `v0.47.0` (2026-12-31)
+- **最近提交**: 2027-01-01
 - **Release 含资产**: 8 个
 
 ## 流行度
 
-- **Star**: 82,834 · **Fork**: 6,597 · **开放 issue**: 1,492 · **贡献者**: 432
+- **Star**: 82,873 · **Fork**: 6,605 · **开放 issue**: 1,492 · **贡献者**: 434
 
 ## 累计统计
 
-- **发布数**: 180 · **已合并 PR**: 2916 · **开放 PR**: 234 · **已关闭 issue**: 1365 · **开放 issue**: 127 · **提交数**: 4094
+- **发布数**: 181 · **已合并 PR**: 2942 · **开放 PR**: 246 · **已关闭 issue**: 1367 · **开放 issue**: 125 · **提交数**: 4120
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-11-01 | 5 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-10-02 | 8 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-04 | 23 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-05 | 100 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-10 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-12-02 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-02 | 6 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-03 | 9 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-05 | 24 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-06 | 100 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-11 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [headroom-ai-0.46.0.tgz](https://github.com/chopratejas/headroom/releases/download/v0.46.0/headroom-ai-0.46.0.tgz) | 129.6 KiB | `native/unknown` |
-| [headroom-openclaw-0.46.0.tgz](https://github.com/chopratejas/headroom/releases/download/v0.46.0/headroom-openclaw-0.46.0.tgz) | 52.5 KiB | `native/unknown` |
-| [headroom_ai-0.46.0-cp310-abi3-macosx_10_12_x86_64.whl](https://github.com/chopratejas/headroom/releases/download/v0.46.0/headroom_ai-0.46.0-cp310-abi3-macosx_10_12_x86_64.whl) | 15.2 MiB | `native/darwin/x64` |
-| [headroom_ai-0.46.0-cp310-abi3-macosx_11_0_arm64.whl](https://github.com/chopratejas/headroom/releases/download/v0.46.0/headroom_ai-0.46.0-cp310-abi3-macosx_11_0_arm64.whl) | 15.2 MiB | `native/darwin/arm64` |
-| [headroom_ai-0.46.0-cp310-abi3-manylinux_2_28_aarch64.whl](https://github.com/chopratejas/headroom/releases/download/v0.46.0/headroom_ai-0.46.0-cp310-abi3-manylinux_2_28_aarch64.whl) | 15.2 MiB | `native/linux/arm64` |
-| [headroom_ai-0.46.0-cp310-abi3-manylinux_2_28_x86_64.whl](https://github.com/chopratejas/headroom/releases/download/v0.46.0/headroom_ai-0.46.0-cp310-abi3-manylinux_2_28_x86_64.whl) | 15.4 MiB | `native/linux/x64` |
-| [headroom_ai-0.46.0-cp310-abi3-win_amd64.whl](https://github.com/chopratejas/headroom/releases/download/v0.46.0/headroom_ai-0.46.0-cp310-abi3-win_amd64.whl) | 15.4 MiB | `other` |
-| [headroom_ai-0.46.0.tar.gz](https://github.com/chopratejas/headroom/releases/download/v0.46.0/headroom_ai-0.46.0.tar.gz) | 3.6 MiB | `native/unknown` |
+| [headroom-ai-0.47.0.tgz](https://github.com/chopratejas/headroom/releases/download/v0.47.0/headroom-ai-0.47.0.tgz) | 129.6 KiB | `native/unknown` |
+| [headroom-openclaw-0.47.0.tgz](https://github.com/chopratejas/headroom/releases/download/v0.47.0/headroom-openclaw-0.47.0.tgz) | 61.3 KiB | `native/unknown` |
+| [headroom_ai-0.47.0-cp310-abi3-macosx_10_12_x86_64.whl](https://github.com/chopratejas/headroom/releases/download/v0.47.0/headroom_ai-0.47.0-cp310-abi3-macosx_10_12_x86_64.whl) | 15.8 MiB | `native/darwin/x64` |
+| [headroom_ai-0.47.0-cp310-abi3-macosx_11_0_arm64.whl](https://github.com/chopratejas/headroom/releases/download/v0.47.0/headroom_ai-0.47.0-cp310-abi3-macosx_11_0_arm64.whl) | 15.8 MiB | `native/darwin/arm64` |
+| [headroom_ai-0.47.0-cp310-abi3-manylinux_2_28_aarch64.whl](https://github.com/chopratejas/headroom/releases/download/v0.47.0/headroom_ai-0.47.0-cp310-abi3-manylinux_2_28_aarch64.whl) | 15.7 MiB | `native/linux/arm64` |
+| [headroom_ai-0.47.0-cp310-abi3-manylinux_2_28_x86_64.whl](https://github.com/chopratejas/headroom/releases/download/v0.47.0/headroom_ai-0.47.0-cp310-abi3-manylinux_2_28_x86_64.whl) | 15.9 MiB | `native/linux/x64` |
+| [headroom_ai-0.47.0-cp310-abi3-win_amd64.whl](https://github.com/chopratejas/headroom/releases/download/v0.47.0/headroom_ai-0.47.0-cp310-abi3-win_amd64.whl) | 15.9 MiB | `other` |
+| [headroom_ai-0.47.0.tar.gz](https://github.com/chopratejas/headroom/releases/download/v0.47.0/headroom_ai-0.47.0.tar.gz) | 4.1 MiB | `native/unknown` |
 
 ## 改进这些数据
 
@@ -77,4 +77,4 @@ headroom 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T06:15:38Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T06:44:44Z._
